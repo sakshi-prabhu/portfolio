@@ -29,6 +29,7 @@ export const articles = [
   { id: 'hello', name: 'Hello', about: 'Three problems, three apps' },
   { id: 'orbit', name: 'Orbit', about: 'A whole day in one place' },
   { id: 'tied', name: 'Tied', about: 'All your links on one page' },
+  { id: 'typearena', name: 'TypeArena', about: 'Two keyboards, one race' },
 ]
 
 export const hello = {
@@ -60,4 +61,15 @@ export const tied = {
     ['Passwords stay out', 'Firebase handles them. Tied\'s server never sees one.'],
   ],
   stack: 'React, Node.js, Express, MongoDB, Tailwind CSS and Firebase sign-in',
+}
+
+export const typearena = {
+  title: 'Two keyboards, one race',
+  lead: 'My first app. Practising my typing alone got dull, so I built a place to race a friend: same words, 60 seconds.',
+  live: 'https://typearena-game.vercel.app',
+  code: 'https://github.com/sakshi-prabhu/TypeArena',
+  // The same words the real battle picks from.
+  words: ['time', 'people', 'world', 'life', 'day', 'practice', 'typing', 'speed', 'focus', 'skill', 'give', 'fun',
+    'which', 'what', 'know', 'learn', 'improve', 'keyboard', 'accuracy', 'game', 'the', 'her', 'because'],
+  stack: 'React, Node.js, Express, Socket.IO and Firebase sign-in',
 }

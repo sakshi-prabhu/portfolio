@@ -4,6 +4,7 @@ import Links from './Links.jsx'
 import Orbit from './Orbit.jsx'
 import { Hello } from './Short.jsx'
 import Tied from './Tied.jsx'
+import TypeArena from './TypeArena.jsx'
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Hello />
         <Orbit />
         <Tied />
+        <TypeArena />
       </main>
       <footer>
         <b>{person.name}</b>
