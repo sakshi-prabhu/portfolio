@@ -9,7 +9,7 @@ export const person = {
   links: [
     ['GitHub', 'https://github.com/sakshi-prabhu'],
     ['LinkedIn', 'https://www.linkedin.com/in/sakshi-prabhu-aa6100384/'],
-    ['Email', 'mailto:sakshiprabhu01@gmail.com'],
+    ['Email', '#letters'],
   ],
 }
 
