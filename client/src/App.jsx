@@ -1,6 +1,7 @@
 import { person } from './content.js'
 import Cover from './Cover.jsx'
 import Links from './Links.jsx'
+import Orbit from './Orbit.jsx'
 import { Hello } from './Short.jsx'
 
 export default function App() {
@@ -9,6 +10,7 @@ export default function App() {
       <Cover />
       <main>
         <Hello />
+        <Orbit />
       </main>
       <footer>
         <b>{person.name}</b>

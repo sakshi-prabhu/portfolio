@@ -74,6 +74,41 @@ figcaption { margin-top: 10px; font-size: 18px; font-style: italic; }
 .toolkit ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px 16px; }
 .toolkit li { font: clamp(21px, 1.9vw, 27px)/1.25 var(--title); }
 
+/* Things to try */
+.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 6px 22px;
+  border: 2px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--light); font-weight: 600; font-size: 19px; text-decoration: none;
+}
+.button:hover { background: #4d3f42; }
+.button.plain { background: transparent; color: var(--ink); }
+.button.plain:hover { background: rgb(42 31 34 / .1); }
+.button[aria-pressed='true'] { background: var(--ink); color: var(--light); }
+.button:disabled { opacity: .5; }
+.box { display: grid; gap: 16px; padding: clamp(20px, 2.6vw, 34px); border-radius: 4px; background: var(--box); }
+.box h3 { margin: 0; }
+.box form { display: grid; }
+.box label { font-weight: 600; }
+.inline { display: flex; flex-wrap: wrap; gap: 10px; }
+.inline input { flex: 1 1 220px; }
+input, textarea { width: 100%; min-height: 48px; margin-top: 4px; padding: 8px 14px; border: 2px solid var(--ink); border-radius: 4px; background: #e6ddd9; }
+.inline input { width: auto; margin: 0; }
+.inline { margin-top: 4px; }
+.card { display: grid; gap: 10px; padding: 18px 20px; background: var(--page); overflow-wrap: anywhere; }
+.small { font-size: 17px; }
+.race-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.count { font: 44px/1 var(--title); color: var(--clay); }
+.track { height: 4.8em; overflow: hidden; font-size: 25px; line-height: 1.6; }
+.track .hit { color: #75676a; }
+.track .miss { background: var(--clay); color: var(--light); }
+.track .next { background: #cf9c91; }
+.race .button { justify-self: start; }
+.result b { font: 44px/1 var(--title); }
+
+.tied-page { display: grid; gap: 10px; padding: 18px 20px; background: var(--page); overflow-wrap: anywhere; }
+.tied-page h4 { font-size: 27px; }
+.tied-page .button { width: 100%; justify-content: space-between; gap: 16px; text-align: left; }
+.tied-page .button span { flex: none; font-weight: 400; }
+
 footer { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; padding: 20px 4vw; background: var(--clay); color: var(--light); }
 footer b { margin-right: auto; font: 24px/1.3 var(--title); }
 footer a { display: inline-flex; align-items: center; min-height: 44px; }
