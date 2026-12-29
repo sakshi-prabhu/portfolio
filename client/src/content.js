@@ -28,6 +28,7 @@ export const cover = {
 export const articles = [
   { id: 'hello', name: 'Hello', about: 'Three problems, three apps' },
   { id: 'orbit', name: 'Orbit', about: 'A whole day in one place' },
+  { id: 'tied', name: 'Tied', about: 'All your links on one page' },
 ]
 
 export const hello = {
@@ -46,4 +47,17 @@ export const orbit = {
     ['Habits are honest', 'You can only tick today.'],
   ],
   stack: 'Next.js, React, MongoDB, Tailwind CSS and web push notifications',
+}
+
+export const tied = {
+  title: 'All your links on one page',
+  lead: 'Keeping track of all my links was messy. So I built one page that holds them all and shows which ones get the most clicks.',
+  live: 'https://try-tied.vercel.app',
+  code: 'https://github.com/sakshi-prabhu/Tied',
+  rules: [
+    ['One visitor, one count', 'Ten visits in a day count as one.'],
+    ['Old addresses still work', 'Change your username, and old links still find you.'],
+    ['Passwords stay out', 'Firebase handles them. Tied\'s server never sees one.'],
+  ],
+  stack: 'React, Node.js, Express, MongoDB, Tailwind CSS and Firebase sign-in',
 }

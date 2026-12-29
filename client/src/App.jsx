@@ -3,6 +3,7 @@ import Cover from './Cover.jsx'
 import Links from './Links.jsx'
 import Orbit from './Orbit.jsx'
 import { Hello } from './Short.jsx'
+import Tied from './Tied.jsx'
 
 export default function App() {
   return (
@@ -11,6 +12,7 @@ export default function App() {
       <main>
         <Hello />
         <Orbit />
+        <Tied />
       </main>
       <footer>
         <b>{person.name}</b>
