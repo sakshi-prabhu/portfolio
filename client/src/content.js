@@ -31,6 +31,7 @@ export const articles = [
   { id: 'tied', name: 'Tied', about: 'All your links on one page' },
   { id: 'typearena', name: 'TypeArena', about: 'Two keyboards, one race' },
   { id: 'backstage', name: 'Backstage', about: 'What one press sets off' },
+  { id: 'toolkit', name: 'Toolkit', about: 'Languages and tools I know' },
 ]
 
 export const hello = {
@@ -94,5 +95,15 @@ export const backstage = {
       'Socket.IO carries it to the server, which passes it on.',
       'Your bar moves on your friend\'s screen.',
     ]],
+  ],
+}
+
+export const toolkit = {
+  title: 'What I know',
+  groups: [
+    ['Languages', ['C', 'C++', 'Java', 'Python', 'JavaScript']],
+    ['MERN stack', ['MongoDB', 'Express', 'React', 'Node.js']],
+    ['Also build with', ['Next.js', 'Tailwind', 'Socket.IO', 'Firebase']],
+    ['Tools', ['Git', 'GitHub', 'Vercel']],
   ],
 }

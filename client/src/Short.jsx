@@ -1,4 +1,4 @@
-import { backstage, hello } from './content.js'
+import { backstage, hello, toolkit } from './content.js'
 import Article from './Article.jsx'
 
 export const Hello = () => (
@@ -16,5 +16,18 @@ export const Backstage = () => (
         </section>
       ))}
     </div>
+  </Article>
+)
+
+export const Toolkit = () => (
+  <Article id="toolkit" title={toolkit.title}>
+    <dl className="toolkit">
+      {toolkit.groups.map(([group, skills]) => (
+        <div key={group}>
+          <dt>{group}</dt>
+          <dd><ul>{skills.map((skill) => <li key={skill}>{skill}</li>)}</ul></dd>
+        </div>
+      ))}
+    </dl>
   </Article>
 )
