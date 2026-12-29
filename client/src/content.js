@@ -26,4 +26,10 @@ export const cover = {
 
 // The contents list, in the order of the page.
 export const articles = [
+  { id: 'hello', name: 'Hello', about: 'Three problems, three apps' },
 ]
+
+export const hello = {
+  title: 'I see a problem, I build an app. Three so far.',
+  lead: 'I\'m Sakshi, a second-year IT engineering student at Sinhgad Institute of Technology and Science, Pune. When something in my day gets annoying, I build a web app to fix it.',
+}
