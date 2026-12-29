@@ -32,6 +32,7 @@ export const articles = [
   { id: 'typearena', name: 'TypeArena', about: 'Two keyboards, one race' },
   { id: 'backstage', name: 'Backstage', about: 'What one press sets off' },
   { id: 'toolkit', name: 'Toolkit', about: 'Languages and tools I know' },
+  { id: 'letters', name: 'Letters', about: 'Write to me' },
 ]
 
 export const hello = {

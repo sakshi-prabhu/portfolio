@@ -1,5 +1,6 @@
 import { person } from './content.js'
 import Cover from './Cover.jsx'
+import Letters from './Letters.jsx'
 import Links from './Links.jsx'
 import Orbit from './Orbit.jsx'
 import { Backstage, Hello, Toolkit } from './Short.jsx'
@@ -17,6 +18,7 @@ export default function App() {
         <TypeArena />
         <Backstage />
         <Toolkit />
+        <Letters />
       </main>
       <footer>
         <b>{person.name}</b>

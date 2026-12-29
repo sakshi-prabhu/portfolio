@@ -109,6 +109,16 @@ input, textarea { width: 100%; min-height: 48px; margin-top: 4px; padding: 8px 1
 .tied-page .button { width: 100%; justify-content: space-between; gap: 16px; text-align: left; }
 .tied-page .button span { flex: none; font-weight: 400; }
 
+/* Letters */
+.box form > input { margin-bottom: 16px; }
+textarea { resize: vertical; }
+.left { margin-bottom: 16px; font-size: 17px; }
+.trap { position: absolute; left: -9999px; }
+form > .button, .sent .button { justify-self: start; }
+.error { margin-bottom: 14px; padding: 10px 14px; background: #cf9c91; font-weight: 600; }
+.sent { display: grid; gap: 16px; }
+.mail { margin-top: 8px; overflow-wrap: anywhere; }
+.mail a { display: inline-flex; align-items: center; min-height: 44px; }
 footer { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; padding: 20px 4vw; background: var(--clay); color: var(--light); }
 footer b { margin-right: auto; font: 24px/1.3 var(--title); }
 footer a { display: inline-flex; align-items: center; min-height: 44px; }
