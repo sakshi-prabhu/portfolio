@@ -1,0 +1,25 @@
+/* Three colours on purpose: clay, paper and ink (the other tones are lighter shades of them).
+   Mid-tone, with no dark theme, no light theme, and no animations or transitions. */
+:root {
+  color-scheme: only light;
+  --clay: #96504a;
+  --page: #cabdb8;
+  --ink: #2a1f22;
+  --light: #f1e3da;
+  --box: #dad0cb;
+  --title: 'Young Serif', Georgia, serif;
+  --side: max(5vw, 18px, calc((100vw - 1140px) / 2));
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 52px; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 20px/1.55 Newsreader, Georgia, serif; overflow-x: clip; }
+h1, h2, h3, h4, p, ol, ul, dl, dd, figure { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+h1, h2, h3, h4 { font-family: var(--title); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+b, dt { font-weight: 600; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 4px; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
