@@ -30,6 +30,7 @@ export const articles = [
   { id: 'orbit', name: 'Orbit', about: 'A whole day in one place' },
   { id: 'tied', name: 'Tied', about: 'All your links on one page' },
   { id: 'typearena', name: 'TypeArena', about: 'Two keyboards, one race' },
+  { id: 'backstage', name: 'Backstage', about: 'What one press sets off' },
 ]
 
 export const hello = {
@@ -72,4 +73,26 @@ export const typearena = {
   words: ['time', 'people', 'world', 'life', 'day', 'practice', 'typing', 'speed', 'focus', 'skill', 'give', 'fun',
     'which', 'what', 'know', 'learn', 'improve', 'keyboard', 'accuracy', 'game', 'the', 'her', 'because'],
   stack: 'React, Node.js, Express, Socket.IO and Firebase sign-in',
+}
+
+export const backstage = {
+  title: 'What happens when you press the button?',
+  lead: 'One small action in each app, from start to finish.',
+  stories: [
+    ['Orbit', 'You type "dinner on Friday at 8"', [
+      'An AI model reads it and suggests a card.',
+      'You press Add, or say no.',
+      'Only after Add is it saved in MongoDB.',
+    ]],
+    ['Tied', 'A visitor presses a link', [
+      'The link opens right away.',
+      'The server skips known bots and repeat clicks.',
+      'A new click is added to the total.',
+    ]],
+    ['TypeArena', 'You type a letter in a race', [
+      'The page works out how far along you are.',
+      'Socket.IO carries it to the server, which passes it on.',
+      'Your bar moves on your friend\'s screen.',
+    ]],
+  ],
 }
